@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/icon.png" alt="WindowsDSPA icon" width="128" height="128" />
+  <img src="assets/icon.png" alt="WindowsDSPA icon" width="240" />
   <h1>WindowsDSPA</h1>
   <p>
     <strong>Seamless, proportional cursor crossing across mixed-resolution Windows monitors.</strong><br />
@@ -97,11 +97,10 @@ cargo run -- --list
 
 ## Inspiration & Credits
 
-WindowsDSPA grew out of combining the best ideas from two great open-source tools and a modern desktop design language:
+WindowsDSPA grew out of combining the best ideas from two great open-source tools:
 
 - **[Dispa](https://github.com/MichaelYuhe/Dispa)** by [MichaelYuhe](https://github.com/MichaelYuhe) — The original macOS display alignment app whose visual edge-band and crosshair calibration UX directly inspired this project (and its name).
 - **[LittleBigMouse](https://github.com/mgth/LittleBigMouse)** by [mgth](https://github.com/mgth) — Pioneered DPI-aware, physically proportional cursor crossing across mixed-resolution Windows monitors.
-- **Parallel Design System** — Inspired the calm, frameless native card layout, typography scale, and light/dark color tokens.
 
 ---
 
